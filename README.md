@@ -231,6 +231,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0041-first-missing-positive](https://github.com/payal-jambhekar/leetcode---solutions/tree/master/0041-first-missing-positive) |
 | [0042-trapping-rain-water](https://github.com/payal-jambhekar/leetcode---solutions/tree/master/0042-trapping-rain-water) |
 | [0049-group-anagrams](https://github.com/payal-jambhekar/leetcode---solutions/tree/master/0049-group-anagrams) |
+| [0054-spiral-matrix](https://github.com/payal-jambhekar/leetcode---solutions/tree/master/0054-spiral-matrix) |
 | [0056-merge-intervals](https://github.com/payal-jambhekar/leetcode---solutions/tree/master/0056-merge-intervals) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/payal-jambhekar/leetcode---solutions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0204-count-primes](https://github.com/payal-jambhekar/leetcode---solutions/tree/master/0204-count-primes) |
@@ -288,6 +289,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/payal-jambhekar/leetcode---solutions/tree/master/0054-spiral-matrix) |
 | [0258-add-digits](https://github.com/payal-jambhekar/leetcode---solutions/tree/master/0258-add-digits) |
 | [0735-asteroid-collision](https://github.com/payal-jambhekar/leetcode---solutions/tree/master/0735-asteroid-collision) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/payal-jambhekar/leetcode---solutions/tree/master/1700-number-of-students-unable-to-eat-lunch) |
@@ -540,6 +542,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/payal-jambhekar/leetcode---solutions/tree/master/0054-spiral-matrix) |
 | [1267-count-servers-that-communicate](https://github.com/payal-jambhekar/leetcode---solutions/tree/master/1267-count-servers-that-communicate) |
 | [2614-prime-in-diagonal](https://github.com/payal-jambhekar/leetcode---solutions/tree/master/2614-prime-in-diagonal) |
 | [3665-twisted-mirror-path-count](https://github.com/payal-jambhekar/leetcode---solutions/tree/master/3665-twisted-mirror-path-count) |
